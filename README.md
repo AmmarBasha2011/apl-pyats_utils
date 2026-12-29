@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pyats_utils للغة APL
 
 مكتبة pyats للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyats`.
